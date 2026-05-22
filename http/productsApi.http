@@ -1,0 +1,47 @@
+@BASE_URL = http://localhost:3000
+
+### Products GET /products
+GET {{BASE_URL}}/products
+
+### Create Product POST /product
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "name": "Gaming Mouse",
+    "description": "RGB Mouse",
+    "price": 890.50,
+    "stock": 10
+}
+
+### Search GET /products/search
+GET {{BASE_URL}}/products/search?q=mouse
+
+
+
+
+### Categories GET /categories
+GET http://localhost:3000/categories
+
+### Create Categories POST /categories
+POST http://localhost:3000/categories
+Content-Type: application/json
+
+{
+    "name": "Gaming"
+}
+
+###
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "name": "Gaming Mouse",
+    "description": "RGB Ligth Saber",
+    "price": 1230.50,
+    "stock": 9,
+    "categoryId": 1
+}
+
+###
+GET http://localhost:3000/products/by-category/1

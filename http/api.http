@@ -1,0 +1,42 @@
+@BASE_URL = http://localhost:3000
+
+### Users GET /users
+GET {{BASE_URL}}/users
+
+### Posts GET /posts
+GET {{BASE_URL}}/posts
+
+### Users GET /users
+GET {{BASE_URL}}/users/1
+
+### Posts GET /posts
+GET {{BASE_URL}}/posts/1
+
+### Create User POST /users
+POST {{BASE_URL}}/users
+Content-Type: application/json
+
+{
+    "email": "l8l@mail.com",
+    "name": "ll"
+}
+
+### UPDATE USER PUT /user:id
+PUT {{BASE_URL}}/users/4
+Content-Type: application/json
+
+{
+    "email": "ap@mail.com",
+    "name": "pp"
+}
+
+### PATCH USER PATCH /user:id
+PATCH {{BASE_URL}}/users/1
+Content-Type: application/json
+
+{
+    "name": "gg"
+}
+
+### DELETE USER DELETE /user:id
+DELETE {{BASE_URL}}/users/8

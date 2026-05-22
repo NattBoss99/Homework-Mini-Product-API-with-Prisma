@@ -1,0 +1,22 @@
+{
+  "name": "prisma",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "devDependencies": {
+    "express": "^5.2.1", 
+    "@prisma/adapter-mariadb": "^7.8.0",
+    "@prisma/client": "^7.8.0"
+  },
+  "dependencies": {
+    "prisma": "^7.8.0"
+  }
+}
